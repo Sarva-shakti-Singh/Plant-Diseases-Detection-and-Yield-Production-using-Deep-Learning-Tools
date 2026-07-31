@@ -61,10 +61,39 @@ Datasets were preprocessed using image resizing, normalization, and data cleanin
 ---
 
 ## 🚀 How to Run the Project
-1. Open the Google Colab notebook
-2. Upload the dataset or connect to Google Drive
-3. Run the cells sequentially
-4. View predictions and performance metrics
+
+### Option 1: Run on Google Colab (Recommended)
+1. Open the Google Colab notebook from this repository
+2. Click "Open in Colab" button in the notebook
+3. Upload the dataset or connect to Google Drive
+4. Run the cells sequentially
+5. View predictions and performance metrics
+
+### Option 2: Run Locally
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sarva-shakti-Singh/Plant-Diseases-Detection-and-Yield-Production-using-Deep-Learning-Tools.git
+   cd Plant-Diseases-Detection-and-Yield-Production-using-Deep-Learning-Tools
+   ```
+2. Install dependencies:
+   ```bash
+   pip install tensorflow keras scikit-learn opencv-python numpy pandas matplotlib seaborn jupyter
+   ```
+3. Launch Jupyter Notebook:
+   ```bash
+   jupyter notebook
+   ```
+4. Open and run the notebooks
+
+---
+
+## 🌐 Live Deployment
+**Coming Soon!** This project will be deployed on:
+- 🤗 [Hugging Face Spaces](#) - Interactive web interface
+- 📓 [Google Colab](#) - Run directly in browser
+- 🎯 [GitHub Pages](#) - Project documentation
+
+For now, use the Google Colab option above to run the project.
 
 ---
 
@@ -73,6 +102,7 @@ Datasets were preprocessed using image resizing, normalization, and data cleanin
 - Real-time disease detection using mobile applications
 - Integration with IoT sensors for real-time yield prediction
 - Model optimization for higher accuracy
+- Web interface deployment (Streamlit/Gradio)
 
 ---
 
